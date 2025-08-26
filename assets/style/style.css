@@ -1,0 +1,22 @@
+.foodstuff {
+  max-height: 200px;
+
+}
+
+body {
+  min-height: 100vh;
+}
+
+
+.foodstuffbox {
+  border-style: double;
+  border-width: 5px;
+  background-color: aqua;
+  cursor: grab;
+  transition: all 1s ease;
+}
+
+.foodstuffbox:hover {
+  cursor: grab;
+  transform: translateY(-8px) scale(1.05);
+}
